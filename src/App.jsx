@@ -5,7 +5,6 @@ import {
   ArrowRight,
   BookOpen,
   Check,
-  ChevronDown,
   CarTaxiFront as Taxi,
   Clock3,
   Copy,
@@ -16,12 +15,11 @@ import {
   Navigation,
   Route,
   Share2,
-  Sparkles,
   X,
 } from 'lucide-react'
 
 const VENUE = {
-  name: 'የኮሜርስ ምሩቃን ማህበር',
+  name: 'የኮሜርስ ምሩቃን ማኅበር',
   area: 'መስቀል ፍላወር',
   lat: 8.99835,
   lng: 38.7684881,
@@ -39,8 +37,8 @@ const routes = [
     summary: 'በቶር ኃይሎች ወይም ሜክሲኮ ቅያሪ',
     steps: [
       ['taxi', '“ሜክሲኮ” የሚል ታክሲ ይያዙ', 'ከአየር ጤና ዋናው የታክሲ መያዣ፤ ቶር ኃይሎችን አልፎ ይሄዳል።'],
-      ['taxi', 'በሜክሲኮ “መስቀል አደባባይ/ቦሌ” ይቀይሩ', 'ረዳቱን “መስቀል ፍላወር አውርደኝ” ይበሉ።'],
-      ['walk', 'ከመስቀል ፍላወር አጭር እግር መንገድ', 'የኮሜርስ ምሩቃን ማህበር ምልክትን ይመልከቱ።'],
+      ['taxi', 'በሜክሲኮ “መስቀል አደባባይ/ቦሌ” የሚል ታክሲ ይቀይሩ', 'ለረዳቱ “መስቀል ፍላወር አውርደኝ” ይበሉ።'],
+      ['walk', 'ከመስቀል ፍላወር አጭር የእግር ጉዞ', 'የኮሜርስ ምሩቃን ማኅበርን ምልክት ይፈልጉ።'],
     ],
   },
   {
@@ -54,8 +52,8 @@ const routes = [
     summary: 'በወሎ ሰፈር ወደ መስቀል ፍላወር',
     steps: [
       ['taxi', '“ወሎ ሰፈር/መስቀል ፍላወር” ታክሲ ይጠይቁ', 'ከቦሌ መድኃኔዓለም ወይም ዋናው መንገድ ይነሱ።'],
-      ['taxi', 'ወሎ ሰፈር ከተቀየሩ የጎተራ አቅጣጫን ይያዙ', 'ለረዳቱ የኮሜርስ ምሩቃን ማህበር ይበሉ።'],
-      ['walk', 'መስቀል ፍላወር ላይ ይውረዱ', 'ቦታው ከዋናው መንገድ ጥቂት ደቂቃ ነው።'],
+      ['taxi', 'ወሎ ሰፈር ከተቀየሩ ወደ ጎተራ አቅጣጫ የሚሄድ ታክሲ ይያዙ', 'ለረዳቱ “የኮሜርስ ምሩቃን ማኅበር” ይበሉ።'],
+      ['walk', 'መስቀል ፍላወር ላይ ይውረዱ', 'ቦታው ከዋናው መንገድ የጥቂት ደቂቃ የእግር ጉዞ ነው።'],
     ],
   },
   {
@@ -69,8 +67,8 @@ const routes = [
     summary: 'በስታዲየም ወይም መስቀል አደባባይ ቅያሪ',
     steps: [
       ['taxi', '“ስታዲየም/መስቀል አደባባይ” ታክሲ ይያዙ', 'ከፒያሳ አራዳ የታክሲ መያዣ ይነሱ።'],
-      ['taxi', '“ቦሌ/ወሎ ሰፈር” የሚል ታክሲ ይቀይሩ', '“መስቀል ፍላወር” ላይ ማውረድ እንዳይረሱ ያሳስቡ።'],
-      ['walk', 'የመጨረሻውን አጭር መንገድ በእግር', 'የቦታውን ፒን ከታች ባለው ካርታ ይክፈቱ።'],
+      ['taxi', '“ቦሌ/ወሎ ሰፈር” የሚል ታክሲ ይቀይሩ', '“መስቀል ፍላወር አውርደኝ” ብለው ለረዳቱ ያስታውሱ።'],
+      ['walk', 'የመጨረሻውን አጭር መንገድ በእግር ይሂዱ', 'የቦታውን ፒን በGoogle Maps ይክፈቱ።'],
     ],
   },
   {
@@ -85,7 +83,7 @@ const routes = [
     steps: [
       ['taxi', '“ሜክሲኮ” ወይም “መስቀል አደባባይ” ታክሲ ይያዙ', 'ከመገናኛ ተርሚናል፤ በኡራኤል የሚያልፍ መሆኑን ያረጋግጡ።'],
       ['taxi', 'መስቀል አደባባይ ከተቀየሩ “ቦሌ/ወሎ ሰፈር” ይበሉ', 'መስቀል ፍላወር ላይ ይውረዱ።'],
-      ['walk', 'ወደ ማህበሩ መግቢያ ይሂዱ', 'የሚያበራውን የቦታ ምልክት በካርታው ይከተሉ።'],
+      ['walk', 'ወደ ማኅበሩ መግቢያ ይሂዱ', 'የቦታውን ፒን በGoogle Maps ይከተሉ።'],
     ],
   },
   {
@@ -100,7 +98,7 @@ const routes = [
     steps: [
       ['taxi', '“መገናኛ” የሚል ሰማያዊ ታክሲ ይያዙ', 'ከሲኤምሲ ዋናው የታክሲ መያዣ ይነሱ።'],
       ['taxi', 'መገናኛ ላይ “ሜክሲኮ/መስቀል አደባባይ” ይቀይሩ', 'በኡራኤል የሚያልፈውን መኪና ይምረጡ።'],
-      ['walk', 'መስቀል ፍላወር ላይ ይውረዱ', 'ወደ የኮሜርስ ምሩቃን ማህበር ፒን ይሂዱ።'],
+      ['walk', 'መስቀል ፍላወር ላይ ይውረዱ', 'ወደ ኮሜርስ ምሩቃን ማኅበር ፒን ይሂዱ።'],
     ],
   },
   {
@@ -113,7 +111,7 @@ const routes = [
     time: '15–30 ደቂቃ',
     summary: 'በመስቀል አደባባይ በኩል',
     steps: [
-      ['taxi', '“ቦሌ/መስቀል ፍላወር” ታክሲ ይጠይቁ', 'ከሜክሲኮ ዋናው መያዣ፤ በመስቀል አደባባይ የሚያልፍ።'],
+      ['taxi', '“ቦሌ/መስቀል ፍላወር” ታክሲ ይጠይቁ', 'ከሜክሲኮ ዋናው መያዣ በመስቀል አደባባይ የሚያልፍ ታክሲ ይምረጡ።'],
       ['taxi', '“መስቀል ፍላወር አውርደኝ” ይበሉ', 'ታክሲው እስከዚያ ካልሄደ በመስቀል አደባባይ ይቀይሩ።'],
       ['walk', 'ከዋናው መንገድ ወደ ቦታው', 'የGoogle Maps ፒኑን ተጠቅመው አጭሩን መንገድ ይከተሉ።'],
     ],
@@ -130,7 +128,7 @@ const routes = [
     steps: [
       ['taxi', '“ጎተራ/መስቀል ፍላወር” ታክሲ ይጠይቁ', 'ከሳሪስ አቦ ወይም ዋናው መንገድ ይነሱ።'],
       ['taxi', 'ጎተራ ከተቀየሩ “መስቀል ፍላወር” ይበሉ', 'በቦሌ መንገድ የሚወጣውን ታክሲ ይምረጡ።'],
-      ['walk', 'በማህበሩ ፒን አጠገብ ይውረዱ', 'የተቀረው መንገድ አጭር የእግር ጉዞ ነው።'],
+      ['walk', 'በማኅበሩ ፒን አጠገብ ይውረዱ', 'የተቀረው መንገድ አጭር የእግር ጉዞ ነው።'],
     ],
   },
 ]
@@ -161,8 +159,8 @@ function MiniMap({ route }) {
   return (
     <div className="map-shell" style={{ '--route': route.color }}>
       <div className="map-topline">
-        <span><Route size={17} /> የመንገድ ምስል</span>
-        <span className="live-pill"><span /> LIVE MAPS READY</span>
+        <span><Route size={17} /> የመንገድ ካርታ</span>
+        <span className="live-pill"><span /> ካርታው ዝግጁ ነው</span>
       </div>
       <svg className="city-map" viewBox="0 0 500 360" role="img" aria-label={`ከ${route.name} ወደ መስቀል ፍላወር የመንገድ ምስል`}>
         <defs>
@@ -239,12 +237,12 @@ function QRModal({ onClose }) {
         <button className="icon-button close-button" onClick={onClose} aria-label="ዝጋ"><X /></button>
         <div className="modal-icon"><Share2 /></div>
         <h2 id="qr-title">መንገዱን ያጋሩ</h2>
-        <p>እንግዶች ይህን ኮድ በስልካቸው ስካን አድርገው መንገዱን መክፈት ይችላሉ።</p>
+        <p>እንግዶች ይህንን ኮድ በስልካቸው በመቃኘት የመንገድ መመሪያውን መክፈት ይችላሉ።</p>
         <div className="qr-frame"><canvas ref={canvasRef} /></div>
         <button className="primary-button full" onClick={async () => {
           if (navigator.share) await navigator.share({ title: 'መሀል ፍለጋ', text: 'የመጽሐፍ ምረቃ ቦታ መምሪያ', url: window.location.href })
           else await navigator.clipboard.writeText(window.location.href)
-        }}><Share2 size={19} /> ሊንኩን ያጋሩ</button>
+        }}><Share2 size={19} /> አገናኙን ያጋሩ</button>
       </section>
     </div>
   )
@@ -280,18 +278,18 @@ function App() {
         <div className="hero-glow glow-one" />
         <div className="hero-glow glow-two" />
         <div className="hero-copy">
-          <div className="eyebrow"><Sparkles size={16} /> የመጽሐፍ ምረቃ ግብዣ</div>
+          <div className="eyebrow">የመጽሐፍ ምረቃ ግብዣ</div>
           <h1><span>መሀል</span> ፍለጋ</h1>
           <p className="byline">በ <strong>አለባቸው አንገሎ</strong></p>
-          <p className="hero-intro">ወደ ዝግጅቱ ሲመጡ እንዳይጠፉ — መነሻዎን ይምረጡ፣ ታክሲውን ይወቁ፣ በቀላሉ ይድረሱ።</p>
+          <p className="hero-intro">ወደ ዝግጅቱ ሲመጡ መንገድ እንዳይጠፋብዎት — መነሻዎን ይምረጡ፣ የታክሲ መስመሩን ይከተሉ፣ በቀላሉ ይድረሱ።</p>
           <div className="hero-actions">
-            <a className="primary-button" href="#directions"><Navigation size={20} /> መንገዴን አሳየኝ</a>
-            <a className="ghost-button" href={placeLink} target="_blank" rel="noreferrer"><MapPin size={19} /> ቦታውን ክፈት</a>
+            <a className="primary-button" href="#directions"><Navigation size={20} /> መንገዱን ይመልከቱ</a>
+            <a className="ghost-button" href={placeLink} target="_blank" rel="noreferrer"><MapPin size={19} /> ቦታውን ይክፈቱ</a>
           </div>
-          <div className="scroll-cue"><ArrowDown size={17} /> ወደ መንገድ መምሪያ</div>
+          <div className="scroll-cue"><ArrowDown size={17} /> ወደ መንገድ መመሪያው</div>
         </div>
 
-        <div className="book-stage" aria-label="መሀል ፍለጋ የመጽሐፍ ሽፋንና የደራሲው ምስል">
+        <div className="book-stage" aria-label="የመሀል ፍለጋ መጽሐፍ የፊት ሽፋን">
           <div className="orbit orbit-one" />
           <div className="orbit orbit-two" />
           <div className="book-shadow" />
@@ -299,12 +297,11 @@ function App() {
             <div className="book-pages" />
             <div className="book-spine" />
             <div className="book-cover">
-              <img src="./book-author.jpeg" alt="ደራሲ አለባቸው አንገሎ ከመሀል ፍለጋ መጽሐፍ ጋር" />
+              <img src="/mehal-feliga-cover.jpg" alt="የመሀል ፍለጋ መጽሐፍ የፊት ሽፋን" width="920" height="1280" fetchPriority="high" />
               <div className="cover-shine" />
             </div>
           </div>
           <div className="floating-card venue-float"><MapPin size={20} /><span><small>መድረሻ</small>መስቀል ፍላወር</span></div>
-          <div className="floating-card taxi-float"><Taxi size={20} /><span><small>መጓጓዣ</small>ሰማያዊ ታክሲ</span></div>
         </div>
       </section>
 
@@ -316,25 +313,36 @@ function App() {
 
       <section className="directions-section" id="directions">
         <div className="section-heading">
-          <div className="eyebrow"><LocateFixed size={16} /> ከየት ነው የሚነሱት?</div>
+          <div className="eyebrow"><LocateFixed size={16} /> ከየት ይነሳሉ?</div>
           <h2>መነሻዎን <span>ይምረጡ</span></h2>
-          <p>ሰባቱ የመነሻ ቦታዎች ቀላል የታክሲ ቅያሪና የቀጥታ ካርታ አላቸው።</p>
+          <p>ለሰባቱ መነሻ ቦታዎች ቀላል የታክሲ ቅያሪ መመሪያና የቀጥታ ካርታ ቀርቧል።</p>
         </div>
 
-        <div className="mobile-select-wrap">
-          <label htmlFor="origin">መነሻ ቦታ</label>
-          <select id="origin" value={activeId} onChange={(event) => setActiveId(event.target.value)}>
-            {routes.map((item) => <option value={item.id} key={item.id}>{item.name} — {item.english}</option>)}
-          </select>
-          <ChevronDown aria-hidden="true" />
-        </div>
-
-        <div className="origin-tabs" role="tablist" aria-label="መነሻ ቦታዎች">
-          {routes.map((item) => (
-            <button key={item.id} role="tab" aria-selected={activeId === item.id} className={activeId === item.id ? 'active' : ''} onClick={() => setActiveId(item.id)} style={{ '--route': item.color }}>
-              <span>{item.name}</span><small>{item.english}</small>
-            </button>
-          ))}
+        <div className="origin-board" style={{ '--active-route': route.color }}>
+          <div className="origin-board-header">
+            <div>
+              <span>የመነሻ ቦታ</span>
+              <strong>{route.name} <small>{route.english}</small></strong>
+            </div>
+            <div className="board-time"><Clock3 size={16} /><span>ግምታዊ ጊዜ</span><strong>{route.time}</strong></div>
+          </div>
+          <div className="origin-track" aria-label="መነሻ ቦታዎች">
+            {routes.map((item, index) => (
+              <button
+                key={item.id}
+                type="button"
+                aria-pressed={activeId === item.id}
+                className={activeId === item.id ? 'origin-choice active' : 'origin-choice'}
+                onClick={() => setActiveId(item.id)}
+                style={{ '--route': item.color }}
+              >
+                <span className="station-index">{String(index + 1).padStart(2, '0')}</span>
+                <i className="station-dot" aria-hidden="true" />
+                <strong>{item.name}</strong>
+                <small>{item.english}</small>
+              </button>
+            ))}
+          </div>
         </div>
 
         <div className="route-layout">
@@ -357,15 +365,15 @@ function App() {
             <a className="primary-button full map-action" href={selectedDirections} target="_blank" rel="noreferrer"><Navigation size={20} /> ከ{route.name} Google Maps ክፈት <ExternalLink size={16} /></a>
           </article>
         </div>
-        <p className="route-note"><Sparkles size={16} /> የታክሲ መስመርና የጉዞ ሰዓት በትራፊክ ሊቀየር ይችላል። ሲሳፈሩ ለረዳቱ “መስቀል ፍላወር” ይበሉ፤ ቀጥታ አቅጣጫውን በGoogle Maps ያረጋግጡ።</p>
+        <p className="route-note">የታክሲ መስመርና የጉዞ ጊዜ በትራፊክ ምክንያት ሊቀየር ይችላል። ሲሳፈሩ ለረዳቱ “መስቀል ፍላወር” ይበሉ፤ ቀጥታ አቅጣጫውን በGoogle Maps ያረጋግጡ።</p>
       </section>
 
       <section className="arrive-section">
         <div className="arrive-copy">
-          <div className="eyebrow"><MapPin size={16} /> የመጨረሻው ፒን</div>
+          <div className="eyebrow"><MapPin size={16} /> ትክክለኛው መድረሻ</div>
           <h2>ከያሉበት ቦታ<br /><span>በቀጥታ ይምጡ</span></h2>
           <p>Google Maps ያሉበትን ቦታ ተጠቅሞ አሁን ያለውን የትራፊክ ሁኔታ ጨምሮ መንገድ ያሳያል።</p>
-          <a className="primary-button" href={currentDirections} target="_blank" rel="noreferrer"><LocateFixed size={20} /> ካለሁበት ቦታ አቅጣጫ</a>
+          <a className="primary-button" href={currentDirections} target="_blank" rel="noreferrer"><LocateFixed size={20} /> ከአሁኑ ቦታዎ አቅጣጫውን ይክፈቱ</a>
         </div>
         <div className="venue-card">
           <div className="venue-pin-large"><MapPin /></div>
@@ -375,7 +383,7 @@ function App() {
           <div className="coordinates"><span>{VENUE.lat.toFixed(5)}</span><i /> <span>{VENUE.lng.toFixed(5)}</span></div>
           <div className="venue-actions">
             <button onClick={copyVenue}>{copied ? <Check /> : <Copy />} {copied ? 'ተቀድቷል' : 'ቦታውን ቅዳ'}</button>
-            <button onClick={() => setShowQR(true)}><Share2 /> አጋራ</button>
+            <button onClick={() => setShowQR(true)}><Share2 /> ያጋሩ</button>
           </div>
         </div>
       </section>

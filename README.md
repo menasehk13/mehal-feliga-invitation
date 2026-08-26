@@ -14,14 +14,29 @@ Mobile-first Amharic invitation and taxi-route guide for the launch of **መሀ�
 ## Local development
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-For a production build:
+## Production and deployment
+
+No environment variables or backend services are required. Build the static site with:
 
 ```bash
+npm run check
 npm run build
+```
+
+The deployable site is generated in `dist/`. On Vercel, Netlify, Cloudflare Pages, or another static host, use:
+
+- Build command: `npm run build`
+- Output directory: `dist`
+- Node.js: version 20 or newer
+
+To test the production build locally:
+
+```bash
+npm run preview -- --host 0.0.0.0
 ```
 
 ## Important note

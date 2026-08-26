@@ -1,10 +1,10 @@
 # መሀል ፍለጋ — የመጽሐፍ ምረቃ መንገድ መምሪያ
 
-Mobile-first Amharic invitation and taxi-route guide for the launch of **መሀል ፍለጋ** by **አለባቸው አንገሎ** at Commerce Graduates Association, Meskel Flower, Addis Ababa.
+Mobile-first Amharic invitation and taxi-route guide for the launch of **መሀል ፍለጋ** by **አለባቸው አንገሎ** at Commerce Graduates Association, Gazebo Square, Addis Ababa.
 
 ## Features
 
-- Seven selectable origins: Ayer Tena, Bole, Piassa, Megenagna, CMC, Mexico, and Saris
+- Six selectable origins: Ayer Tena, Bole, Piassa, Megenagna, CMC, and Saris + Kaliti
 - Animated lightweight city map and moving blue taxi
 - Practical Amharic taxi-transfer guidance
 - Google Maps links for live directions and traffic-aware navigation

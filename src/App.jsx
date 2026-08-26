@@ -20,7 +20,7 @@ import {
 
 const VENUE = {
   name: 'የኮሜርስ ምሩቃን ማኅበር',
-  area: 'መስቀል ፍላወር',
+  area: 'ጋዜቦ አደባባይ',
   lat: 8.99835,
   lng: 38.7684881,
 }
@@ -34,11 +34,11 @@ const routes = [
     color: '#e3ff68',
     path: 'M76 83 C142 102 148 176 218 195 S316 194 389 244',
     time: '55–80 ደቂቃ',
-    summary: 'በቶር ኃይሎች ወይም ሜክሲኮ ቅያሪ',
+    summary: 'በሜክሲኮ በኩል፤ ከኬኬር ሕንፃ በስተጀርባ “ጋዜቦ” ታክሲ ይያዙ',
     steps: [
       ['taxi', '“ሜክሲኮ” የሚል ታክሲ ይያዙ', 'ከአየር ጤና ዋናው የታክሲ መያዣ፤ ቶር ኃይሎችን አልፎ ይሄዳል።'],
-      ['taxi', 'በሜክሲኮ “መስቀል አደባባይ/ቦሌ” የሚል ታክሲ ይቀይሩ', 'ለረዳቱ “መስቀል ፍላወር አውርደኝ” ይበሉ።'],
-      ['walk', 'ከመስቀል ፍላወር አጭር የእግር ጉዞ', 'የኮሜርስ ምሩቃን ማኅበርን ምልክት ይፈልጉ።'],
+      ['walk', 'ሜክሲኮ ላይ ወርደው ከኬኬር ሕንፃ በስተጀርባ ወዳለው መያዣ ይሂዱ', 'የ“ጋዜቦ” ታክሲዎች ከዚያ ይነሳሉ።'],
+      ['taxi', '“ጋዜቦ” የሚል ታክሲ ይያዙ', 'ለረዳቱ “ጋዜቦ አደባባይ አውርደኝ” ይበሉ።'],
     ],
   },
   {
@@ -49,11 +49,11 @@ const routes = [
     color: '#ffb652',
     path: 'M400 92 C360 104 367 164 331 186 S354 229 389 244',
     time: '20–35 ደቂቃ',
-    summary: 'በወሎ ሰፈር ወደ መስቀል ፍላወር',
+    summary: 'ደምበል ላይ ይውረዱ፤ በቀኝ በኩል ካለው መያዣ “ጋዜቦ” ታክሲ ይያዙ',
     steps: [
-      ['taxi', '“ወሎ ሰፈር/መስቀል ፍላወር” ታክሲ ይጠይቁ', 'ከቦሌ መድኃኔዓለም ወይም ዋናው መንገድ ይነሱ።'],
-      ['taxi', 'ወሎ ሰፈር ከተቀየሩ ወደ ጎተራ አቅጣጫ የሚሄድ ታክሲ ይያዙ', 'ለረዳቱ “የኮሜርስ ምሩቃን ማኅበር” ይበሉ።'],
-      ['walk', 'መስቀል ፍላወር ላይ ይውረዱ', 'ቦታው ከዋናው መንገድ የጥቂት ደቂቃ የእግር ጉዞ ነው።'],
+      ['taxi', 'ከቦሌ ታክሲ ይዘው ደምበል ላይ ይውረዱ', 'ከቦሌ መድኃኔዓለም ወይም ከቦሌ ዋናው መንገድ ይነሱ።'],
+      ['walk', 'በደምበል ከወረዱ በኋላ ወደ ቀኝ በኩል ይሂዱ', 'የታክሲ መያዣው በቀኝ በኩል ይገኛል።'],
+      ['taxi', '“ጋዜቦ” የሚል ታክሲ ይያዙ', 'ለረዳቱ “ጋዜቦ አደባባይ አውርደኝ” ይበሉ።'],
     ],
   },
   {
@@ -64,11 +64,11 @@ const routes = [
     color: '#ff7c73',
     path: 'M169 61 C199 104 232 123 247 161 S328 230 389 244',
     time: '30–50 ደቂቃ',
-    summary: 'በስታዲየም ወይም መስቀል አደባባይ ቅያሪ',
+    summary: 'ደምበል ላይ ይውረዱ፤ በቀኝ በኩል ካለው መያዣ “ጋዜቦ” ታክሲ ይያዙ',
     steps: [
-      ['taxi', '“ስታዲየም/መስቀል አደባባይ” ታክሲ ይያዙ', 'ከፒያሳ አራዳ የታክሲ መያዣ ይነሱ።'],
-      ['taxi', '“ቦሌ/ወሎ ሰፈር” የሚል ታክሲ ይቀይሩ', '“መስቀል ፍላወር አውርደኝ” ብለው ለረዳቱ ያስታውሱ።'],
-      ['walk', 'የመጨረሻውን አጭር መንገድ በእግር ይሂዱ', 'የቦታውን ፒን በGoogle Maps ይክፈቱ።'],
+      ['taxi', 'ከፒያሳ ታክሲ ይዘው ደምበል ላይ ይውረዱ', 'ከፒያሳ አራዳ የታክሲ መያዣ ይነሱ።'],
+      ['walk', 'በደምበል ከወረዱ በኋላ ወደ ቀኝ በኩል ይሂዱ', 'የታክሲ መያዣው በቀኝ በኩል ይገኛል።'],
+      ['taxi', '“ጋዜቦ” የሚል ታክሲ ይያዙ', 'ለረዳቱ “ጋዜቦ አደባባይ አውርደኝ” ይበሉ።'],
     ],
   },
   {
@@ -79,11 +79,11 @@ const routes = [
     color: '#64e3be',
     path: 'M400 155 C360 156 330 171 325 196 S359 233 389 244',
     time: '25–45 ደቂቃ',
-    summary: 'በኡራኤል ወደ መስቀል አደባባይ',
+    summary: 'ደምበል ላይ ይውረዱ፤ በቀኝ በኩል ካለው መያዣ “ጋዜቦ” ታክሲ ይያዙ',
     steps: [
-      ['taxi', '“ሜክሲኮ” ወይም “መስቀል አደባባይ” ታክሲ ይያዙ', 'ከመገናኛ ተርሚናል፤ በኡራኤል የሚያልፍ መሆኑን ያረጋግጡ።'],
-      ['taxi', 'መስቀል አደባባይ ከተቀየሩ “ቦሌ/ወሎ ሰፈር” ይበሉ', 'መስቀል ፍላወር ላይ ይውረዱ።'],
-      ['walk', 'ወደ ማኅበሩ መግቢያ ይሂዱ', 'የቦታውን ፒን በGoogle Maps ይከተሉ።'],
+      ['taxi', 'ከመገናኛ ታክሲ ይዘው ደምበል ላይ ይውረዱ', 'ከመገናኛ ዋናው የታክሲ መያዣ ይነሱ።'],
+      ['walk', 'በደምበል ከወረዱ በኋላ ወደ ቀኝ በኩል ይሂዱ', 'የታክሲ መያዣው በቀኝ በኩል ይገኛል።'],
+      ['taxi', '“ጋዜቦ” የሚል ታክሲ ይያዙ', 'ለረዳቱ “ጋዜቦ አደባባይ አውርደኝ” ይበሉ።'],
     ],
   },
   {
@@ -98,37 +98,22 @@ const routes = [
     steps: [
       ['taxi', '“መገናኛ” የሚል ሰማያዊ ታክሲ ይያዙ', 'ከሲኤምሲ ዋናው የታክሲ መያዣ ይነሱ።'],
       ['taxi', 'መገናኛ ላይ “ሜክሲኮ/መስቀል አደባባይ” ይቀይሩ', 'በኡራኤል የሚያልፈውን መኪና ይምረጡ።'],
-      ['walk', 'መስቀል ፍላወር ላይ ይውረዱ', 'ወደ ኮሜርስ ምሩቃን ማኅበር ፒን ይሂዱ።'],
-    ],
-  },
-  {
-    id: 'mexico',
-    name: 'ሜክሲኮ',
-    english: 'Mexico',
-    origin: 'Mexico Square, Addis Ababa',
-    color: '#c49aff',
-    path: 'M209 232 C251 208 287 199 320 213 S356 240 389 244',
-    time: '15–30 ደቂቃ',
-    summary: 'በመስቀል አደባባይ በኩል',
-    steps: [
-      ['taxi', '“ቦሌ/መስቀል ፍላወር” ታክሲ ይጠይቁ', 'ከሜክሲኮ ዋናው መያዣ በመስቀል አደባባይ የሚያልፍ ታክሲ ይምረጡ።'],
-      ['taxi', '“መስቀል ፍላወር አውርደኝ” ይበሉ', 'ታክሲው እስከዚያ ካልሄደ በመስቀል አደባባይ ይቀይሩ።'],
-      ['walk', 'ከዋናው መንገድ ወደ ቦታው', 'የGoogle Maps ፒኑን ተጠቅመው አጭሩን መንገድ ይከተሉ።'],
+      ['walk', 'ጋዜቦ አደባባይ ላይ ይውረዱ', 'ወደ ኮሜርስ ምሩቃን ማኅበር ፒን ይሂዱ።'],
     ],
   },
   {
     id: 'saris',
-    name: 'ሳሪስ',
-    english: 'Saris',
-    origin: 'Saris Abo, Addis Ababa',
+    name: 'ሳሪስ + ቃሊቲ',
+    english: 'Saris + Kaliti',
+    origin: 'Saris, Addis Ababa',
     color: '#ff8ebe',
     path: 'M423 311 C408 294 407 272 389 244',
     time: '20–35 ደቂቃ',
-    summary: 'በጎተራ በኩል ወደ መስቀል ፍላወር',
+    summary: 'በጎተራ በኩል፤ አጎና ሲኒማ ላይ ታክሲ ይቀይሩ',
     steps: [
-      ['taxi', '“ጎተራ/መስቀል ፍላወር” ታክሲ ይጠይቁ', 'ከሳሪስ አቦ ወይም ዋናው መንገድ ይነሱ።'],
-      ['taxi', 'ጎተራ ከተቀየሩ “መስቀል ፍላወር” ይበሉ', 'በቦሌ መንገድ የሚወጣውን ታክሲ ይምረጡ።'],
-      ['walk', 'በማኅበሩ ፒን አጠገብ ይውረዱ', 'የተቀረው መንገድ አጭር የእግር ጉዞ ነው።'],
+      ['taxi', 'ከሳሪስ ወይም ከቃሊቲ “ጎተራ” የሚል ታክሲ ይያዙ', 'አጎና ሲኒማ ላይ ይውረዱ።'],
+      ['taxi', 'ከአጎና ሲኒማ “ደንበል” የሚል ታክሲ ይያዙ', 'ለረዳቱ “ጋዜቦ አደባባይ አውርደኝ” ይበሉ።'],
+      ['taxi', 'ጋዜቦ አደባባይ ላይ ይውረዱ', 'የተቀረው መንገድ አጭር የእግር ጉዞ ነው።'],
     ],
   },
 ]
@@ -139,6 +124,39 @@ const landmarks = [
   { x: 349, y: 178, label: 'ወሎ ሰፈር' },
   { x: 389, y: 244, label: 'መድረሻ' },
 ]
+
+const routeLandmarks = {
+  ayertena: [
+    { x: 76, y: 83, label: 'አየር ጤና' },
+    { x: 218, y: 195, label: 'ሜክሲኮ' },
+    { x: 310, y: 205, label: 'ኬኬር ሕንፃ' },
+    { x: 389, y: 244, label: 'መድረሻ' },
+  ],
+  bole: [
+    { x: 400, y: 92, label: 'ቦሌ' },
+    { x: 362, y: 150, label: 'ደምበል' },
+    { x: 350, y: 211, label: 'መያዣ' },
+    { x: 389, y: 244, label: 'መድረሻ' },
+  ],
+  piassa: [
+    { x: 169, y: 61, label: 'ፒያሳ' },
+    { x: 276, y: 172, label: 'ደምበል' },
+    { x: 350, y: 216, label: 'መያዣ' },
+    { x: 389, y: 244, label: 'መድረሻ' },
+  ],
+  megenagna: [
+    { x: 400, y: 155, label: 'መገናኛ' },
+    { x: 344, y: 181, label: 'ደምበል' },
+    { x: 350, y: 216, label: 'መያዣ' },
+    { x: 389, y: 244, label: 'መድረሻ' },
+  ],
+  saris: [
+    { x: 423, y: 311, label: 'ሳሪስ + ቃሊቲ' },
+    { x: 406, y: 285, label: 'ጎተራ' },
+    { x: 399, y: 266, label: 'አጎና ሲኒማ' },
+    { x: 389, y: 244, label: 'መድረሻ' },
+  ],
+}
 
 function TaxiIcon() {
   return (
@@ -162,7 +180,7 @@ function MiniMap({ route }) {
         <span><Route size={17} /> የመንገድ ካርታ</span>
         <span className="live-pill"><span /> ካርታው ዝግጁ ነው</span>
       </div>
-      <svg className="city-map" viewBox="0 0 500 360" role="img" aria-label={`ከ${route.name} ወደ መስቀል ፍላወር የመንገድ ምስል`}>
+      <svg className="city-map" viewBox="0 0 500 360" role="img" aria-label={`ከ${route.name} ወደ ጋዜቦ አደባባይ የመንገድ ካርታ`}>
         <defs>
           <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
             <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#315046" strokeWidth=".6" opacity=".35" />
@@ -183,7 +201,7 @@ function MiniMap({ route }) {
           <path d="M465 63c-67 33-99 61-117 111s-65 72-128 89" />
           <path d="M18 126c91-6 144 17 208 55s128 25 255-4" />
         </g>
-        {landmarks.map((spot) => (
+        {(routeLandmarks[route.id] || landmarks).map((spot) => (
           <g key={spot.label} className="landmark" transform={`translate(${spot.x} ${spot.y})`}>
             <circle r="3" />
             <text x="7" y="-7">{spot.label}</text>
@@ -201,13 +219,13 @@ function MiniMap({ route }) {
           <circle cy="-3" r="6" fill="#0f211b" />
         </g>
         <g className="origin-dot">
-          <circle cx={route.id === 'saris' ? 423 : route.id === 'cmc' ? 455 : route.id === 'bole' ? 400 : route.id === 'megenagna' ? 400 : route.id === 'piassa' ? 169 : route.id === 'mexico' ? 209 : 76} cy={route.id === 'saris' ? 311 : route.id === 'cmc' ? 91 : route.id === 'bole' ? 92 : route.id === 'megenagna' ? 155 : route.id === 'piassa' ? 61 : route.id === 'mexico' ? 232 : 83} r="7" />
+          <circle cx={route.id === 'saris' ? 423 : route.id === 'cmc' ? 455 : route.id === 'bole' ? 400 : route.id === 'megenagna' ? 400 : route.id === 'piassa' ? 169 : 76} cy={route.id === 'saris' ? 311 : route.id === 'cmc' ? 91 : route.id === 'bole' ? 92 : route.id === 'megenagna' ? 155 : route.id === 'piassa' ? 61 : 83} r="7" />
         </g>
       </svg>
       <div className="map-caption">
         <span><strong>{route.name}</strong><small>መነሻ</small></span>
         <ArrowRight size={20} />
-        <span><strong>መስቀል ፍላወር</strong><small>መድረሻ</small></span>
+        <span><strong>ጋዜቦ አደባባይ</strong><small>መድረሻ</small></span>
       </div>
     </div>
   )
@@ -301,7 +319,7 @@ function App() {
               <div className="cover-shine" />
             </div>
           </div>
-          <div className="floating-card venue-float"><MapPin size={20} /><span><small>መድረሻ</small>መስቀል ፍላወር</span></div>
+          <div className="floating-card venue-float"><MapPin size={20} /><span><small>መድረሻ</small>ጋዜቦ አደባባይ</span></div>
         </div>
       </section>
 
@@ -315,7 +333,7 @@ function App() {
         <div className="section-heading">
           <div className="eyebrow"><LocateFixed size={16} /> ከየት ይነሳሉ?</div>
           <h2>መነሻዎን <span>ይምረጡ</span></h2>
-          <p>ለሰባቱ መነሻ ቦታዎች ቀላል የታክሲ ቅያሪ መመሪያና የቀጥታ ካርታ ቀርቧል።</p>
+          <p>ለስድስቱ መነሻ ቦታዎች ቀላል የታክሲ ቅያሪ መመሪያና የቀጥታ ካርታ ቀርቧል።</p>
         </div>
 
         <div className="origin-board" style={{ '--active-route': route.color }}>
@@ -365,7 +383,7 @@ function App() {
             <a className="primary-button full map-action" href={selectedDirections} target="_blank" rel="noreferrer"><Navigation size={20} /> ከ{route.name} Google Maps ክፈት <ExternalLink size={16} /></a>
           </article>
         </div>
-        <p className="route-note">የታክሲ መስመርና የጉዞ ጊዜ በትራፊክ ምክንያት ሊቀየር ይችላል። ሲሳፈሩ ለረዳቱ “መስቀል ፍላወር” ይበሉ፤ ቀጥታ አቅጣጫውን በGoogle Maps ያረጋግጡ።</p>
+        <p className="route-note">የታክሲ መስመርና የጉዞ ጊዜ በትራፊክ ምክንያት ሊቀየር ይችላል። ሲሳፈሩ ለረዳቱ “ጋዜቦ አደባባይ” ይበሉ፤ ቀጥታ አቅጣጫውን በGoogle Maps ያረጋግጡ።</p>
       </section>
 
       <section className="arrive-section">
